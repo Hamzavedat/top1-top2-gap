@@ -1,0 +1,35 @@
+============================================================
+CHANGE XGBOOST: 11-FOLD CROSS VALIDATION PERFORMANCE
+============================================================
+Mean Train Accuracy: 0.7890 (± 0.0052)
+Mean Test Accuracy : 0.6810 (± 0.0451)
+
+Cumulative Test Classification Report (All Folds):
+               precision    recall  f1-score   support
+
+Unchanged (0)       0.69      0.66      0.67       583
+  Changed (1)       0.67      0.70      0.69       583
+
+     accuracy                           0.68      1166
+    macro avg       0.68      0.68      0.68      1166
+ weighted avg       0.68      0.68      0.68      1166
+
+============================================================
+PCA EXPLAINED VARIANCE & LOADINGS (COEFFICIENTS)
+============================================================
+PC1 Explained Variance: 64.01%
+PC2 Explained Variance: 12.68%
+ 
+Top Features contributing to PC1 
+  - ratio_20: 0.2658
+  - gap_coef_variation: 0.2649
+  - ratio_10: 0.2636
+  - ratio_50: 0.2636
+  - mean_gap: -0.2625
+
+Top Features contributing to PC2 
+  - last3_gap: 0.4384
+  - last_gap: 0.4050
+  - final_gap: 0.3765
+  - mean_neg_drop: 0.2785
+  - jump_count: -0.2104
